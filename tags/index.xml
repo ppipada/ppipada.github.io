@@ -12,9 +12,16 @@
 			<copyright>Copyright © 2016-Present Pankaj Pipada. All Rights Reserved.</copyright>
 		
 		
-			<lastBuildDate>Wed, 02 Dec 2026 14:05:26 +0530</lastBuildDate>
+			<lastBuildDate>Mon, 07 Dec 2026 11:45:37 +0530</lastBuildDate>
 		
 			<atom:link href="https://pankajpipada.com/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Life</title>
+				<link>https://pankajpipada.com/tags/life/</link>
+				<pubDate>Mon, 07 Dec 2026 10:00:00 +0530</pubDate>
+				<guid>https://pankajpipada.com/tags/life/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Books</title>
 				<link>https://pankajpipada.com/tags/books/</link>
@@ -27,13 +34,6 @@
 				<link>https://pankajpipada.com/tags/science-fiction/</link>
 				<pubDate>Mon, 30 Nov 2026 12:00:00 +0530</pubDate>
 				<guid>https://pankajpipada.com/tags/science-fiction/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Life</title>
-				<link>https://pankajpipada.com/tags/life/</link>
-				<pubDate>Tue, 17 Nov 2026 12:00:00 +0530</pubDate>
-				<guid>https://pankajpipada.com/tags/life/</guid>
 				<description></description>
 			</item>
 			<item>
